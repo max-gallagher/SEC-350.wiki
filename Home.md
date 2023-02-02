@@ -6,4 +6,3 @@ SEC-350
 
 [[Time Settings]]
 
-[[fw01]]
