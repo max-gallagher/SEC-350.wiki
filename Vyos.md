@@ -3,7 +3,7 @@
 
 set system host-name <HOSTNAME>
 
-## Interface Commands
+### Interface Commands
 
 set interfaces ethernet <ADAPTER> description <DESCRIPTION>
 
