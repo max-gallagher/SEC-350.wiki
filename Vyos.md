@@ -1,7 +1,10 @@
 #  VYOS Commands
 
+### Initial Config Stuff
 
-set system host-name <HOSTNAME>
+set system host-name (hostname)
+
+sudo passwd 
 
 ### Interface Commands
 
@@ -32,3 +35,4 @@ set nat source rule 10 outbound-interface (adapter)
 set nat source rule 10 source address (ip with subnet)
 
 set nat source rule 10 translation address masquerade
+
