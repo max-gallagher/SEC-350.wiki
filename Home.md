@@ -6,3 +6,6 @@ SEC-350
 
 [[Time Settings]]
 
+[[fw01 max]]
+
+[[fw-mgmt max]]
