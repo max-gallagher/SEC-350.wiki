@@ -9,3 +9,5 @@ SEC-350
 [[fw01 max]]
 
 [[fw-mgmt max]]
+
+[[Wazuh]]
