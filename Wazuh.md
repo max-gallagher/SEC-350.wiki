@@ -25,5 +25,5 @@ _In the case of the Lab we selected Red Hat/CentOS, CentOS6 or Higher, x86_64, 1
 
 `sudo WAZUH_MANAGER='172.16.200.10' WAZUH_AGENT_GROUP='Linux' yum install https://packages.wazuh.com/4.x/yum/wazuh-agent-4.3 10-1.x86_64.rpm`
 
--Start the agent with 'sudo systemctl daemon-reload`, `sudo systemctl enable wazuh-agent`, and `sudo systemctl start wazuh-agent`
+-Start the agent with `sudo systemctl daemon-reload`, `sudo systemctl enable wazuh-agent`, and `sudo systemctl start wazuh-agent`
 
