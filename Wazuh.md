@@ -23,5 +23,5 @@ _In the case of the Lab we selected Red Hat/CentOS, CentOS6 or Higher, x86_64, 1
 
 - Then run the command it gives you on the agent machine
 
-`sudo WAZUH_MANAGER='172.16.200.10' WAZUH_AGENT_GROUP='Linux' yum install` https://packages.wazuh.com/4.x/yum/wazuh-agent-4.3 10-1.x86_64.rpm`
+`sudo WAZUH_MANAGER='172.16.200.10' WAZUH_AGENT_GROUP='Linux' yum install https://packages.wazuh.com/4.x/yum/wazuh-agent-4.3 10-1.x86_64.rpm`
 
