@@ -25,3 +25,8 @@
 
 ## Configuring OSQuery
 
+1. On your agent system (web01) create the file osquery.conf under the /etc/osquery/ directory
+
+   -This is where your OSQuery configs will be stored
+
+2. I decided to use the example config supplied on the [Wazuh Documentation Page](https://documentation.wazuh.com/current/user-manual/capabilities/osquery.html?highlight=osquery) which is shown below.![](https://cdn.discordapp.com/attachments/765409235705659392/1080718121658241044/image.png)
