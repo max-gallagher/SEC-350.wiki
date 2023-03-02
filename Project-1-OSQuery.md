@@ -21,3 +21,7 @@
 `sudo yum-config-manager --enable osquery-s3-rpm-repo`
 
 `sudo yum install osquery`
+
+
+## Configuring OSQuery
+
