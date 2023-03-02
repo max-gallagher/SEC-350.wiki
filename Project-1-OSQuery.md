@@ -52,3 +52,7 @@
 2. This brought us to our OSQuery Dashboard which contains some basic information
 
 3. Select Events next to the dashboard to see the events that are occurring on your wazuh agents.
+
+# Demonstration Video
+
+https://drive.google.com/file/d/1wi9reAaZd_PQTijntFyq9AVsN1XLU3P9/view
