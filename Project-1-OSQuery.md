@@ -2,7 +2,7 @@
 
 ## Prerequisite Installs
 
-1. Make sure that you are downloading OSQuery on a device that is a Wazuh Agent as shown **[here](https://github.com/max-gallagher/SEC-350/wiki/Wazuh) **
+1. Make sure that you are downloading OSQuery on a device that is a Wazuh Agent as shown [here](https://github.com/max-gallagher/SEC-350/wiki/Wazuh)
 
 ## Installing OSQuery (I chose to use web01 so this for a rocky linux system)
 
