@@ -27,7 +27,7 @@
 
 1. Enable OSQuery on your Wazuh Agent by going to the /var/ossec/etc/ directory and editing the ossec.conf file
 
-  -The section that you will want to edit is titled "Osquery integration" and the changes you want to make are that you want to set `disabled` to `no` and set `add_labels` to `no`
+  -The section that you will want to edit is titled "Osquery integration" and the changes you want to make are that you want to set `disabled` to `no` and set `add_labels` to `no` as shown below
 
   ![](https://cdn.discordapp.com/attachments/765409235705659392/1080719156653068320/image.png)
 
