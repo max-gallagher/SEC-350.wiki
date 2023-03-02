@@ -11,3 +11,5 @@ SEC-350
 [[fw-mgmt max]]
 
 [[Wazuh]]
+
+[[Project 1 OSQuery]]
