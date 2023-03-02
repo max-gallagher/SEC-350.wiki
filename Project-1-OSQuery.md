@@ -23,7 +23,7 @@
 `sudo yum install osquery`
 
 
-## Configuring OSQuery
+## Configuring OSQuery on web01
 
 1. Enable OSQuery on your Wazuh Agent by going to the /var/ossec/etc/ directory and editing the ossec.conf file
 
@@ -39,3 +39,16 @@
 
 ![](https://cdn.discordapp.com/attachments/765409235705659392/1080718121658241044/image.png)
 
+## Config OSQuery on Wazuh
+
+1. On Wazuh web GUI Open the drop-down menu and go to settings and from there go to Modules
+
+2. Scroll down until you find "Threat Detection and Response" and enable OSQuery
+
+## Checking OSQuery through Wazuh
+
+1. On Wazih web GUI once again open the drop-down menu and this time go to "Modules", you should now see OSQuery as an option and select it
+
+2. This brought us to our OSQuery Dashboard which contains some basic information
+
+3. Select Events next to the dashboard to see the events that are occurring on your wazuh agents.
