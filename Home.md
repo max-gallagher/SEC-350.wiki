@@ -1,5 +1,7 @@
 SEC-350
 
+[[Assessment Prep]]
+
 [[Vyos]]
 
 [[Syslog]]
