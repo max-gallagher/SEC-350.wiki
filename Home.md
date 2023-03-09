@@ -13,3 +13,5 @@ SEC-350
 [[Wazuh]]
 
 [[Project 1 OSQuery]]
+
+[[Current Firewall Config]]
