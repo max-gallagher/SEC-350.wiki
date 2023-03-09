@@ -119,6 +119,8 @@ set zone-policy zone WAN from DMZ firewall name 'DMZ-to-WAN'
 set zone-policy zone WAN from LAN firewall name 'LAN-to-WAN'
 set zone-policy zone WAN interface 'eth0'
 
+***
+
 
 ## Hints
 
