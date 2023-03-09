@@ -36,23 +36,25 @@ nano /etc/dhcp/dhcpd.conf
 
 subnet 172.16.150.0 netmask 255.255.255.0 {
 
-    option routers 172.16.150.2;
+ option routers 172.16.150.2;
 
-    option subnet-mask 255.255.255.0;
+ option subnet-mask 255.255.255.0;
 
-    option domain-name-servers 172.16.150.2;
+ option domain-name-servers 172.16.150.2;
 
-    range 172.16.150.100 172.16.150.150;
+ range 172.16.150.100 172.16.150.150;
 
-    default-lease-time 3600;
+ default-lease-time 3600;
 
-    max-lease-time 14400;
+ max-lease-time 14400;
 
     }
 
 
 systemctl enable dhcpd
+
 systemctl start dhcpd
+
 ## Firewall Config
 
 > `set firewall name DMZ-to-LAN default-action 'drop'`
