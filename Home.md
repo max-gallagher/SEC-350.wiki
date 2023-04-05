@@ -16,6 +16,8 @@ SEC-350
 
 [[Project 1 OSQuery]]
 
+[[Project 2 Remote Access Research and Integration]]
+
 [[Current Firewall Config]]
 
 # [[Network Diagram]]
