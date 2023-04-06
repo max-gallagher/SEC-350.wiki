@@ -35,3 +35,13 @@ _**VPN: Wireguard**_
 ![image](https://user-images.githubusercontent.com/70865313/230240982-9c8fbb40-8f3d-428a-b3c2-80b8ab2c28a0.png)
 
 3. Click save
+
+# Setting up wireguard interface in edge01
+
+1. create private and public keys with (source: [https://bootstrap-it.com/wireguard-vpn/](https://bootstrap-it.com/wireguard-vpn/)) : 
+
+`wg genkey | sudo tee /etc/wireguard/private.key`
+
+`chmod go= /etc/wireguard/private.key`
+
+`cat /etc/wireguard/private.key | wg pubkey | sudo tee`
