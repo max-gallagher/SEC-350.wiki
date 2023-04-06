@@ -50,11 +50,11 @@ _**VPN: Wireguard**_
 
 - `set interface wireguard wg0`
 
-- `set interface wireguard wg0 address xxx.xxx.xxx.xxx/xx (in this case I did 10.0.45.1/24)
+- `set interface wireguard wg0 address xxx.xxx.xxx.xxx/xx` (in this case I did 10.0.45.1/24)
 
-- `set interface wireguard wg0 peer x (in this case it was traveler-max)
+- `set interface wireguard wg0 peer x` (in this case it was traveler-max)
 
-- `set interface wireguard wg0 allowed-ips xxx.xxx.xxx.xxx/xx (this will be the IP you want the VPN to use in this case 10.0.45.20/32)
+- `set interface wireguard wg0 allowed-ips xxx.xxx.xxx.xxx/xx` (this will be the IP you want the VPN to use in this case 10.0.45.20/32)
 
 - `set interface wireguard wg0 public-key xxxxxxxx` (insert public key of peer in this case traveler-max)
 
@@ -63,3 +63,4 @@ _**VPN: Wireguard**_
 - `set interface wireguard wg0 private-key xxxxxxxx` (insert private key of the firewall in this case edge01)
 
 
+![image](https://user-images.githubusercontent.com/70865313/230260474-e3866ce6-4eb0-402b-aaf4-2d63bfbfe0a6.png)
