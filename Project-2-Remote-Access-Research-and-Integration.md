@@ -24,7 +24,7 @@ _**VPN: Wireguard**_
 2. Then run `sudo apt install wireguard` to install wireguard
 
 
-# Configuring the tunnel (Traveler)
+# Setting up the tunnel (Traveler)
 
 1. Right click in the tunnel section of the interface and click "add empty tunnel"
 
