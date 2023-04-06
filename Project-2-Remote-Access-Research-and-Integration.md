@@ -3,7 +3,7 @@
 _**VPN: Wireguard**_
 
 
-# Initial Downloads 
+# Initial Downloads (Traveler and Edge01)
 
 ## Traveler Wireguard Install
 
