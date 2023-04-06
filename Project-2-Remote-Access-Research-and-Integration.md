@@ -1,7 +1,19 @@
 # Project 2 Remote Access Research and Integration
 
-_**VPN: Wireguard**_
 
+## _**VPN: Wireguard**_
+
+## Sources
+
+https://docs.vyos.io/en/equuleus/configuration/interfaces/ethernet.html
+
+https://docs.vyos.io/en/equuleus/configuration/interfaces/wireguard.html
+
+https://bootstrap-it.com/wireguard-vpn/
+
+https://jasonschaefer.com/wireguard-vpn-on-vyos/
+
+https://mullvad.net/en/help/wireguard-app-windows/
 
 # Initial Downloads (Traveler and Edge01)
 
