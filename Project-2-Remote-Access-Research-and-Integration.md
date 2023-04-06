@@ -138,3 +138,26 @@ https://mullvad.net/en/help/wireguard-app-windows/
 
 `set firewall name LAN-to-MGMT rule 30 protocol tcp `
 
+
+# Now its time to test
+
+1. On traveler activate the tunnel, it should say that the tunnel is active and there should be a green shield with a check mark
+
+![image](https://user-images.githubusercontent.com/70865313/230268287-71e92d49-095a-43b7-9b0c-223b8233e37d.png)
+
+
+2. Open rdp on traveler and use the IP of mgmt02 (172.16.200.11)
+
+![image](https://user-images.githubusercontent.com/70865313/230268394-e76c62bb-dcf2-42f7-8cce-9a92c94a3376.png)
+
+3. Click connect and you should be prompted to login
+
+![image](https://user-images.githubusercontent.com/70865313/230268457-49c2f188-69fc-4c8b-af7b-f00ec5c03965.png)
+
+4. If everything is setup right the RDP should work!
+
+![image](https://user-images.githubusercontent.com/70865313/230268786-535480be-65d5-4beb-aae8-ede0533d133d.png)
+
+5. If it is not working this is the prompt you would get
+
+![image](https://user-images.githubusercontent.com/70865313/230268717-b3984afe-70ba-46a2-8804-c84f119eb30b.png)
