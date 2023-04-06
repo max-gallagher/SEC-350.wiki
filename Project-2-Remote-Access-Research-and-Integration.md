@@ -19,9 +19,9 @@ _**VPN: Wireguard**_
 
 ## Edge 01 Wireguard Install
 
-1. sudo apt update
+1. Run `sudo apt update` to make sure everything is up to date and ready to be installed
 
-2. sudo apt install wireguard
+2. Then run `sudo apt install wireguard` to install wireguard
 
 
 # Configuring the tunnel (Traveler)
