@@ -36,7 +36,8 @@ _**VPN: Wireguard**_
 
 3. Click save
 
-# Setting up wireguard interface in edge01
+
+# Create a keypair for edge01
 
 1. create private and public keys with (source: [https://bootstrap-it.com/wireguard-vpn/](https://bootstrap-it.com/wireguard-vpn/)) : 
 
@@ -46,7 +47,14 @@ _**VPN: Wireguard**_
 
 `cat /etc/wireguard/private.key | wg pubkey | sudo tee`
 
-2. Go into config mode and create/configure the new interface:
+# Configure Wireguard tunnel
+
+![image](https://user-images.githubusercontent.com/70865313/230262443-321744df-3cf5-4441-86cd-69fcb4839503.png)
+
+
+# Setting up wireguard interface in edge01
+
+1. Go into config mode and create/configure the new interface:
 
 - `set interface wireguard wg0`
 
@@ -64,3 +72,5 @@ _**VPN: Wireguard**_
 
 
 ![image](https://user-images.githubusercontent.com/70865313/230260474-e3866ce6-4eb0-402b-aaf4-2d63bfbfe0a6.png)
+
+
