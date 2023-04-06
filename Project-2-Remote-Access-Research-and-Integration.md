@@ -49,6 +49,18 @@ _**VPN: Wireguard**_
 
 # Configure Wireguard tunnel
 
+1. Right click the tunnel you made earlier and click edit tunnel
+
+2. Set up the tunnel like I did below
+
+- Address = the address you want the VPN assigning
+
+- Public Key = the public key for edge01
+
+- Allowed IPs = The IP for the start of the subnet of the VPN and the mgmt networks subnet
+
+- Endpoint = Personal WAN IP with port 51820 (default wireguard port)
+
 ![image](https://user-images.githubusercontent.com/70865313/230262443-321744df-3cf5-4441-86cd-69fcb4839503.png)
 
 
