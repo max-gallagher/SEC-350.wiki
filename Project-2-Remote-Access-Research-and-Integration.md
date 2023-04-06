@@ -25,3 +25,12 @@ _**VPN: Wireguard**_
 
 
 # Configuring the tunnel (Traveler)
+
+1. Right click in the tunnel section of the interface and click "add empty tunnel"
+![image](https://user-images.githubusercontent.com/70865313/230241000-5c33431e-8c5c-40aa-abbe-72d1a9744712.png)
+
+2. Then you will be prompted to create a name for the tunnel and you will see your public key and private key
+ 
+![image](https://user-images.githubusercontent.com/70865313/230240982-9c8fbb40-8f3d-428a-b3c2-80b8ab2c28a0.png)
+
+3. Click save
