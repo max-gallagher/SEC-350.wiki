@@ -45,3 +45,21 @@ _**VPN: Wireguard**_
 `chmod go= /etc/wireguard/private.key`
 
 `cat /etc/wireguard/private.key | wg pubkey | sudo tee`
+
+2. Go into config mode and create/configure the new interface:
+
+- `set interface wireguard wg0`
+
+- `set interface wireguard wg0 address xxx.xxx.xxx.xxx/xx (in this case I did 10.0.45.1/24)
+
+- `set interface wireguard wg0 peer x (in this case it was traveler-max)
+
+- `set interface wireguard wg0 allowed-ips xxx.xxx.xxx.xxx/xx (this will be the IP you want the VPN to use in this case 10.0.45.20/32)
+
+- `set interface wireguard wg0 public-key xxxxxxxx` (insert public key of peer in this case traveler-max)
+
+- `set interface wireguard wg0 port 51820` (this is the default wireguard port)
+
+- `set interface wireguard wg0 private-key xxxxxxxx` (insert private key of the firewall in this case edge01)
+
+
