@@ -1,0 +1,28 @@
+Deliverable 1: Introduce your threat actor and the specific TTPs you are looking for.  Who are they and what is their attribution and motivation.  Provide an overview of a specific incident attributed to this attacker.
+
+Threat Actor: Indrik Spider
+
+TTPS: 
+
+- User Execution: Malicious File
+
+- Create Admin Account
+
+- Service Stop
+
+- Credential Dumping
+
+
+Indrik Spider is a Russian cybercrime group that focuses on ransomware attacks 
+
+
+
+Deliverable 2: Create the conditions that generate the telemetry that are associated with at least three of your TTPs.  This could be logs, active processes, strange use of powershell, files, callouts to specific IPs or DNS ,hashes etc…
+
+
+Deliverable 3: Use your chosen detection tools to identify the host, process, file or activity that flags activity by your chosen threat actor.  Dashboards in wazuh or your selected SIEM are encouraged, alternatively, canned queries with your conditions are fine too.
+
+
+Deliverable 4: Your demonstration should briefly cover the documentation you've written that documents any client modifications (example, enabling powershell logging), agent deployment and configuration, server monitoring configuration.
+
+
