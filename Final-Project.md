@@ -1,3 +1,5 @@
+# Max Gallagher and Maxwell Berry Final Project: Threat Hunting
+
 ## **Deliverable 1: Introduce your threat actor and the specific TTPs you are looking for.  Who are they and what is their attribution and motivation.  Provide an overview of a specific incident attributed to this attacker.**
 
 Threat Actor: Indrik Spider
