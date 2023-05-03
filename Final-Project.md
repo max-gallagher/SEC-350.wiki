@@ -2,9 +2,9 @@
 
 ## **Deliverable 1: Introduce your threat actor and the specific TTPs you are looking for.  Who are they and what is their attribution and motivation.  Provide an overview of a specific incident attributed to this attacker.**
 
-Threat Actor: Indrik Spider
+### Threat Actor: Indrik Spider
 
-TTPS: 
+### TTPS: 
 
 - User Execution: Malicious File
 
@@ -14,6 +14,7 @@ TTPS:
 
 - Credential Dumping
 
+### Background Info
 
 Indrik Spider is a Russian cybercrime group that was first uncovered in 2014, they were most well-known for operating the Dridex Malware which is a now a well known trojan and the BitPaymer ransomware. They used Dridex to steal millions of dollars from banks and other organizations up until 2017 when the switched to using BitPaymer. Indrik Spider as a group was motivated purely by financial gain but the generally only targeted organizations instead of specific individuals.
 
