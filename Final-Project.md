@@ -119,6 +119,10 @@ Invoke-Mimikatz -Command lsadump::sam | Out-File -FilePath C:\Users\Public\Docum
 
 ![image](https://user-images.githubusercontent.com/70865313/236074898-1e926fda-87d2-4b82-aef6-90b3beab16dc.png)
 
+-We also decided that the best way to simulate the attacker sending the file was through a fake phishing email (gmail actually detected it as a potential phishing attack which was a relief seeing how obvious we made it.)
+
+![image](https://user-images.githubusercontent.com/70865313/236075651-0a42942d-42f2-440b-ace6-b50d859b051a.png)
+
 
 
 ## **Deliverable 3: Use your chosen detection tools to identify the host, process, file or activity that flags activity by your chosen threat actor.  Dashboards in wazuh or your selected SIEM are encouraged, alternatively, canned queries with your conditions are fine too.**
