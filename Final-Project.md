@@ -26,7 +26,7 @@ Source: https://techcrunch.com/2019/04/02/arizona-beverages-ransomware/
 
 -We decided that the best way to perform the TTPs that we picked out from Indrik Spider was through the use of powershell scripting, 
 
--originally we planned on doing it through Empire which is how they usually went about using PowerShell scripts but we learned that it only was compatible with windows 7 ([More info on Empire]((https://www.kali.org/tools/powershell-empire/#:~:text=On%20the%20PowerShell%20side%2C%20Empire,in%20a%20usability%2Dfocused%20framework.)))
+-originally we planned on doing it through [Empire]((https://www.kali.org/tools/powershell-empire/#:~:text=On%20the%20PowerShell%20side%2C%20Empire,in%20a%20usability%2Dfocused%20framework.)) which is how they usually went about using PowerShell scripts but we learned that it only was compatible with windows 7 
 
 
 Final Culminated Script:
