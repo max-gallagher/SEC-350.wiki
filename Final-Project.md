@@ -175,4 +175,28 @@ Invoke-Mimikatz -Command lsadump::sam | Out-File -FilePath C:\Users\Public\Docum
 
 ## **Deliverable 4: Your demonstration should briefly cover the documentation you've written that documents any client modifications (example, enabling PowerShell logging), agent deployment and configuration, server monitoring configuration.**
 
-Video Link: https://drive.google.com/file/d/1I76K7yj7tVUbY7REjNcFBkDpuaj3bsPt/view?usp=sharing
+Video Link: [https://drive.google.com/file/d/1I76K7yj7tVUbY7REjNcFBkDpuaj3bsPt/view?usp=sharing](https://drive.google.com/file/d/1I76K7yj7tVUbY7REjNcFBkDpuaj3bsPt/view?usp=sharing)
+
+Video of executable running, we forgot to include it in main video: [https://drive.google.com/file/d/1s6U84ObHfOqjoDMDiIs_gH20czXR0dKC/view](https://drive.google.com/file/d/1s6U84ObHfOqjoDMDiIs_gH20czXR0dKC/view)
+
+## **Deliverable 5: Roles and Responsibilities, Lastly, If you were on a team, discuss who did what and any difficulties encountered in the project.(1 point)
+
+Max:
+
+-Helped find the threat actor and decide on the TTPs
+
+-Researched into Indrik Spider and wrote the summary + thereat attack that they did
+
+-Recreating the Actor Activity, writing the script
+
+Maxwell:
+-Helped find the threat actor and decide on the TTPs
+
+-Working with and documenting Wazuh and figuring out how to detect the threat attack
+
+
+Difficulties:
+
+- We planned on working with Empire as that is what Indrik Spider used when working with powershell but we then learned it did not work with windows 10
+
+- Microsoft has tried really hard to stop Mimikatz from being used so we had to jump through a few hoops to make it work
