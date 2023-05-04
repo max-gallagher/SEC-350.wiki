@@ -175,3 +175,4 @@ Invoke-Mimikatz -Command lsadump::sam | Out-File -FilePath C:\Users\Public\Docum
 
 ## **Deliverable 4: Your demonstration should briefly cover the documentation you've written that documents any client modifications (example, enabling PowerShell logging), agent deployment and configuration, server monitoring configuration.**
 
+Video Link: https://drive.google.com/file/d/1I76K7yj7tVUbY7REjNcFBkDpuaj3bsPt/view?usp=sharing
