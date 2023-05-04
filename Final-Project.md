@@ -187,9 +187,10 @@ Max:
 
 -Researched into Indrik Spider and wrote the summary + thereat attack that they did
 
--Recreating the Actor Activity, writing the script
+-Recreating the Actor Activity, writing the script and documenting the process
 
 Maxwell:
+
 -Helped find the threat actor and decide on the TTPs
 
 -Working with and documenting Wazuh and figuring out how to detect the threat attack
