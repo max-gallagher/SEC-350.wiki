@@ -183,7 +183,7 @@ Video of executable running, we forgot to include it in main video: [https://dri
 
 Max:
 
--Helped find the threat actor and decide on the TTPs
+-Helped find the threat actor and decide on the TTPs (Deliv 1)
 
 -Researched into Indrik Spider and wrote the summary + thereat attack that they did (Deliv 1)
 
@@ -191,7 +191,7 @@ Max:
 
 Maxwell:
 
--Helped find the threat actor and decide on the TTPs
+-Helped find the threat actor and decide on the TTPs (Deliv 1)
 
 -Working with and documenting Wazuh and figuring out how to detect the threat attack (Deliv 3)
 
