@@ -130,6 +130,45 @@ Invoke-Mimikatz -Command lsadump::sam | Out-File -FilePath C:\Users\Public\Docum
 ### Wazuh Configuration
 -Once you have successfully installed Wazuh onto your system you want to use the Username and Password that it provides to login to your Wazuh portal. Once inside you will see a photo similar to the one below.
 
+![image](https://user-images.githubusercontent.com/71224774/236082276-e516f8e8-eacf-4b9a-a752-a5c870b4bcad.png)
 
-## **Deliverable 4: Your demonstration should briefly cover the documentation you've written that documents any client modifications (example, enabling powershell logging), agent deployment and configuration, server monitoring configuration.**
+-Once you have successfully reached the Wazuh portal, you must navigate to the agent's portion. You can do this by clicking on the agent number under the total agent's label on the modules page or you can do this by clicking the dropdown in the top left corner and clicking on agents.
+
+![image](https://user-images.githubusercontent.com/71224774/236082532-fd6b05f4-9424-49d3-8ee5-c88a462adc11.png)
+
+-After clicking agents you should see a photo similar to the one below.
+
+![image](https://user-images.githubusercontent.com/71224774/236082683-930e897d-84cd-4ae9-8406-e6eda92d14dd.png)
+
+-After you have gotten to this page you should see a label with a plus that says “Deploy new agent” click on this. You should see a page similar to the one below.
+
+![image](https://user-images.githubusercontent.com/71224774/236082783-2bbbd755-8984-4e26-8825-6671208c070d.png)
+
+-From here you need to plug in data for your new agent. In our case we are using a windows machine so we would need to put in a Windows operating system and put in the Wazuh server address which for us was 172.16.200.10. Then we needed to assign this new computer to the Windows group.
+
+![image](https://user-images.githubusercontent.com/71224774/236082863-de42334b-66a6-420e-8660-50aeaaaf4c56.png)
+
+-For the 4rth step, we need to copy the command below and put it onto a powershell shell to install the Wazuh agent on the computer. The command looks similar to the one below.
+
+![image](https://user-images.githubusercontent.com/71224774/236082895-32c28508-933c-48c4-aded-8f22ea9d4008.png)
+
+-Once this has run on your computer you need to restart the Agent on the computer. You can do this by running the following command in the same Powershell shell.
+
+![image](https://user-images.githubusercontent.com/71224774/236082955-805a49ab-84b0-4c84-ae3c-7c884e16015d.png)
+
+-Now that you have successfully installed the Wazuh agent, make sure that it will catch everything that you want to look for when it comes to malware or other suspicious activity.
+-You can navigate to the MITRE ATT&CK threat detection tab under modules.
+
+![image](https://user-images.githubusercontent.com/71224774/236083006-9786f655-3ddf-464c-b325-c48f4a3e1316.png)
+
+-Once here you will need to navigate to the frameworks tab to find a variety of attacks, techniques, and tactics that Wazuh will log/monitor for you. It should look similar to the screenshot below.
+
+![image](https://user-images.githubusercontent.com/71224774/236083051-f0af5ec1-be58-4655-bc10-1c9a0a36a590.png)
+
+-To check to see if anything has been logged or flagged on your system you need to navigate to Modules then to your Agent then to Security Events then finally you need to click on the events tab and you should see a list of events that have taken place on your system.
+
+![image](https://user-images.githubusercontent.com/71224774/236083101-486e99cf-860b-4162-b1ec-a00f7cb1f3eb.png)
+
+
+## **Deliverable 4: Your demonstration should briefly cover the documentation you've written that documents any client modifications (example, enabling PowerShell logging), agent deployment and configuration, server monitoring configuration.**
 
