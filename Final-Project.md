@@ -185,15 +185,15 @@ Max:
 
 -Helped find the threat actor and decide on the TTPs
 
--Researched into Indrik Spider and wrote the summary + thereat attack that they did
+-Researched into Indrik Spider and wrote the summary + thereat attack that they did (Deliv 1)
 
--Recreating the Actor Activity, writing the script and documenting the process
+-Recreating the Actor Activity, writing the script and documenting the process (Deliv 2)
 
 Maxwell:
 
 -Helped find the threat actor and decide on the TTPs
 
--Working with and documenting Wazuh and figuring out how to detect the threat attack
+-Working with and documenting Wazuh and figuring out how to detect the threat attack (Deliv 3)
 
 
 Difficulties:
