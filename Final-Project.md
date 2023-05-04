@@ -169,6 +169,9 @@ Invoke-Mimikatz -Command lsadump::sam | Out-File -FilePath C:\Users\Public\Docum
 
 ![image](https://user-images.githubusercontent.com/71224774/236083101-486e99cf-860b-4162-b1ec-a00f7cb1f3eb.png)
 
+-This is what a proper Wazuh log for our threat simulation will look like:
+
+![image](https://user-images.githubusercontent.com/70865313/236091045-256957dc-b4f6-4f83-a37c-2a0f0a8ed7a9.png)
 
 ## **Deliverable 4: Your demonstration should briefly cover the documentation you've written that documents any client modifications (example, enabling PowerShell logging), agent deployment and configuration, server monitoring configuration.**
 
